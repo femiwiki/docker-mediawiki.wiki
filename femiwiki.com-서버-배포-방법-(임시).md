@@ -21,7 +21,7 @@ $ ssh -i fw.pem [USER]@[WWW_HOST]
 
 ```bash
 $ cd /vagrant
-$ sudo ADMIN_PW=[ADMIN_PW] ./www/provision.sh https femiwiki.com [PARSOID_IP_OR_HOST] [ADMIN_PW]
+$ sudo ADMIN_PW=[ADMIN_PW] ./www/provision.sh https femiwiki.com parsoid.femiwiki.com [ADMIN_PW]
 ```
 
 ## 롤백
