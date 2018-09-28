@@ -23,6 +23,7 @@ $ ssh -i fw.pem [USER]@[WWW_HOST]
 $ cd /vagrant
 $ sudo ADMIN_PW=[ADMIN_PW] ./www/provision.sh https femiwiki.com parsoid.femiwiki.com [ADMIN_PW]
 ```
+이 때 `if [ ! -f /opt/femiwiki-provisioned ]; then ... fi` 블록에 들어있는 내용은 실행되지 않으니 주의.
 
 ## 롤백
 
