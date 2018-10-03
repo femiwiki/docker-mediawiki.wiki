@@ -6,7 +6,7 @@
 
 ```bash
 $ cd femiwiki.com
-$ git pull --recurse-submodules 
+$ git pull
 ...
 $ rsync -avz --rsync-path="sudo rsync" -e "ssh -i fw.pem" * [USER]@[WWW_HOST]:/vagrant
 ```
